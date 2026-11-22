@@ -28,7 +28,7 @@ Currently pursuing a degree in **Computer Information Systems - Cybersecurity** 
 - **Memory Injection** and Process Hollowing
 - **Adversary Emulation** and Red Team tooling
 - **Vulnerability Research** and Proof-of-Concept development
-- _Note: due to issues with github & some of the research I am/have worked on, a lot of development has been moved to: jackalsyn.com_
+- _Note: due to issues with github & some of the research I am/have worked on, a lot of development has been moved to: https://www.jackalsyn.com_
 
 > "True security comes from understanding both sides of the attack-defense relationship."
 
