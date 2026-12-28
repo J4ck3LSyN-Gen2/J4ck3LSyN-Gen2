@@ -21,7 +21,7 @@
 
 I'm a self-taught Security Researcher and Offensive Tool Developer with over 15 years of hands-on experience in cybersecurity. My journey began in the early days of Windows 7 and EternalBlue, where I developed a deep passion for understanding how systems actually work by breaking them.
 
-Currently pursuing a degree in **Computer Information Systems - Cybersecurity** while maintaining active offensive research. My focus lies in:
+My focus lies in:
 
 - **Custom Implant Development** and C2 frameworks
 - **Evasion Techniques** (user-mode and kernel-level)
@@ -38,7 +38,6 @@ Currently pursuing a degree in **Computer Information Systems - Cybersecurity** 
 
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
-| **[CVESniff](https://github.com/J4ck3LSyN-Gen2/CVESniff.git)** | A tool for bulk CVE indexing & vulnerability intel. | Python | 
 | **[NGF:Next-Generation-Fetch](https://github.com/J4ck3LSyN-Gen2/NGF)** | An enterprise-grade, OpSec-aware proxy harvesting and validation suite designed for security professionals and researchers. | Python, Proxychains, Docker, Tor |
 | **[vimShark](https://github.com/J4ck3LSyN-Gen2/vimShark)** | Interactive terminal-based packet analyzer with vim-like controls, built for efficient network reconnaissance. | Python (Scapy + Urwid) |
 | **[Cruxable](https://github.com/J4ck3LSyN-Gen2/Cruxable)** | Operational command and intelligence aggregation dashboard. | - |
